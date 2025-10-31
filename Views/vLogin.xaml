@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="arodriguezExamen.Views.vLogin"
+             Title="vLogin">
+    <VerticalStackLayout Spacing="20" Padding="25">
+
+
+        <Label Text="LOGIN"
+            TextColor="Red"
+            FontSize="20"
+            HorizontalOptions="Center"/>
+
+        <Image Source="uisraelpic.jpg"
+               MaximumHeightRequest="200"/>
+
+
+        <!-- Grid 3 filas x 2 columnas -->
+        <Grid RowSpacing="10" ColumnSpacing="10">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+
+
+            <Label Text="Usuario:" Grid.Row="0" Grid.Column="0" VerticalOptions="Center" />
+            <Entry x:Name="entryUser" Grid.Row="0" Grid.Column="1" Placeholder="Ingrese usuario" />
+
+
+            <Label Text="Contraseña:" Grid.Row="1" Grid.Column="0" VerticalOptions="Center" />
+            <Entry x:Name="entryPass" Grid.Row="1" Grid.Column="1" Placeholder="Ingrese contraseña" IsPassword="True" />
+
+
+            <!-- Espacio para mensaje opcional -->
+            <Label x:Name="lblMessage" Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="2" Text="" HorizontalOptions="Center" />
+        </Grid>
+
+
+        <Button Text="Iniciar Sesión" Clicked="BtnLogin_Clicked" />
+
+
+    </VerticalStackLayout>
+</ContentPage>
